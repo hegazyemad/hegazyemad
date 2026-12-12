@@ -1,16 +1,17 @@
-## Hi there 👋
+# Emad Hegazy 👋
 
-<!--
-**hegazyemad/hegazyemad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Keto & low-carb nutrition coach based in Abu Dhabi, UAE. Sharing practical keto content since 2015.
 
-Here are some ideas to get you started:
+## What I do
+- 🎥 YouTube: Keto Diet Lifestyle — keto, low-carb & intermittent fasting, explained simply
+- 👥 Facebook community: Ketogenic Lifestyle — Keto Community (35,000+ members)
+- 📸 Instagram: @adam.nutritionist
+- 📚 Arabic keto e-books on Gumroad
+- 💬 Private diet follow-up on WhatsApp
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links
+- YouTube: https://youtube.com/@-ketogeniclifestyle
+- Instagram: https://www.instagram.com/adam.nutritionist
+- Facebook group: https://www.facebook.com/groups/1792595397709580
+- Gumroad bundle: https://hegaziemad.gumroad.com/l/wwrzp
+- WhatsApp: https://wa.me/201126200261
